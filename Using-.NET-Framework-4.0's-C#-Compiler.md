@@ -1,5 +1,5 @@
 # Summary
-This is a simple explanation on how to take many C# scripts (files with the extension ``.cs``) and "turn" them into their intended files, be it a library, executable, or something else.
+This is a simple explanation on how to take C# scripts (files with the extension ``.cs``) and "turn" them into their intended files, be it a library, executable, or something else.
 
 ### CSC.exe
 Each Windows computer that has Microsoft's .NET Framework v4.0 ought to have, also included, csc.exe, rather known as a C-sharp compiler. It doesn't feature above the language's version 5.0 though, so in cases, compiling will not work.
